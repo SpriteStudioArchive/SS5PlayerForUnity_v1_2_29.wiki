@@ -5,6 +5,14 @@
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
+##（重要）SpriteStudioArchiveとは  
+SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連するリポジトリの  
+旧バージョンのドキュメントを参照するためのアーカイブアカウントです。  
+このwikiにかれてる情報は旧バージョンの内容となります。  
+ソースコードはオリジナルリポジトリのタグ（バージョン番号）から取得してください。  
+最新情報は[SpriteStudioSDK](https://github.com/SpriteStudioArchive/SpriteStudio5-SDK/wiki)を参照してください。  
+一部リンクが切れている箇所がございます。ご了承ください。  
+
 
 ## はじめに
 
